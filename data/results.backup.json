@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "profile": {
+    "name": "",
+    "targetUnits": 86
+  },
+  "years": [
+    {
+      "id": "1a371059-7570-497b-b1e4-cd69d2956573",
+      "name": "Year 2",
+      "semesters": [
+        {
+          "id": "768aba41-c812-4d31-8e09-cc389e22956e",
+          "name": "First Semester",
+          "courses": [
+            {
+              "id": "5dd1c2b5-7685-4b65-ba5c-0bc87cc8f570",
+              "code": "CHM 211",
+              "title": "Basic Inorganic Chem I",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "eeba3aca-b6d4-4287-acf8-8ae17321207c",
+              "code": "CHM 212",
+              "title": "Basic Physical Chem I",
+              "units": 2,
+              "grade": "B"
+            },
+            {
+              "id": "3f4543c9-e2b1-4235-8f2c-95f9a2048396",
+              "code": "CHM 213",
+              "title": "Basic Organic Chemistry",
+              "units": 3,
+              "grade": "A"
+            },
+            {
+              "id": "ff5656e1-7c64-4f21-9573-157101f3f3fe",
+              "code": "CHM 214",
+              "title": "Experimental Chem II",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "65598e92-b946-414b-a1e3-6ad00c3a2e8c",
+              "code": "FRE 139",
+              "title": "French for Science I",
+              "units": 2,
+              "grade": "B"
+            },
+            {
+              "id": "10c8aa52-08d1-4acf-bc31-b79d16b4d9e9",
+              "code": "MAT 237",
+              "title": "Mathematics for Non-Majors I",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "ec85285e-c4b5-43ea-ba6f-baa1a8738a19",
+              "code": "PHS 214",
+              "title": "Modern Physics I",
+              "units": 2,
+              "grade": "B"
+            },
+            {
+              "id": "259a7c02-1e8e-4a79-99c9-8d6f7868fefd",
+              "code": "PHS 216",
+              "title": "Electronics I",
+              "units": 2,
+              "grade": "C"
+            }
+          ]
+        },
+        {
+          "id": "b4b8fa63-4143-4384-a4a6-5173252f2c21",
+          "name": "Second Semester",
+          "courses": [
+            {
+              "id": "7fe1913f-efe2-4515-b2cb-09c99ea8a01b",
+              "code": "CHM 221",
+              "title": "Basic Inorganic Chem II",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "e5c9b784-ee12-4c0f-8a5a-2173abaac096",
+              "code": "CHM 222",
+              "title": "Basic Physical Chem II",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "0d3bb9bc-94f0-4c3f-853e-e9880ea4beb7",
+              "code": "CHM 223",
+              "title": "Experimental Chem III",
+              "units": 2,
+              "grade": "B"
+            },
+            {
+              "id": "e798cac7-c1ce-4d50-a477-1faa25ebcb90",
+              "code": "CSC 120",
+              "title": "Computer Problem Solving",
+              "units": 3,
+              "grade": "C"
+            },
+            {
+              "id": "2f8bf38d-ca42-4c01-80b0-387fe1bde400",
+              "code": "FRE 164",
+              "title": "French for Science II",
+              "units": 2,
+              "grade": "C"
+            },
+            {
+              "id": "32ebc5d9-1fa8-4bc3-bd63-557460806d0e",
+              "code": "MAT 247",
+              "title": "Mathematics for Non-Majors II",
+              "units": 2,
+              "grade": "C"
+            },
+            {
+              "id": "9b17dc75-7f21-41e2-aad8-a534fd89c866",
+              "code": "ZLY 222",
+              "title": "Man and the Environment",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "0ebf8290-c72f-44e0-adf5-117aa72c7b7a",
+              "code": "MAT 102",
+              "title": "Calculus",
+              "units": 3,
+              "grade": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b96e3706-f3f7-497b-b333-bd488c8482a1",
+      "name": "Year 3",
+      "semesters": [
+        {
+          "id": "c5b64085-493e-4881-a928-47a81aa6dd23",
+          "name": "First Semester",
+          "courses": [
+            {
+              "id": "8e2fdb15-6656-4d24-b1b3-521fba29f380",
+              "code": "CHM 315",
+              "title": "Chemical Thermodynamics",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "6a7e79fb-3a34-418d-9549-4f6423b7f583",
+              "code": "CHM 316",
+              "title": "Methods of Chemical Analysis",
+              "units": 2,
+              "grade": "B"
+            },
+            {
+              "id": "4a037ec1-23cf-4b5e-9af5-76afabd8f080",
+              "code": "CHM 317",
+              "title": "Atomic Spectroscopy",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "2a6505b1-c42a-44ce-87da-ed6bf18482b0",
+              "code": "CHM 331",
+              "title": "Chemistry of Main Group Elements",
+              "units": 2,
+              "grade": "C"
+            },
+            {
+              "id": "f734d2c0-50e1-4d0b-a2a5-75644edb42ea",
+              "code": "CHM 332",
+              "title": "Experimental Chemistry IV",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "51e0ceca-abca-4e2e-b4a1-250770b51127",
+              "code": "CHM 333",
+              "title": "Experimental Chemistry V",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "ea9451fa-ee80-4eec-b8db-02b941724c51",
+              "code": "CHM 334",
+              "title": "Applied Spectroscopy",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "8744bf2b-6c6b-41e4-8e54-81f5c971a1fa",
+              "code": "FSC 311",
+              "title": "History And Philosophy of Science",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "91600359-faaa-46bc-b3a3-9101a1c4738f",
+              "code": "ICH 311",
+              "title": "Industrial Chemistry I",
+              "units": 2,
+              "grade": "B"
+            }
+          ]
+        },
+        {
+          "id": "3aa878bf-4db5-4bc8-8387-337595a80ecf",
+          "name": "Second Semester",
+          "courses": [
+            {
+              "id": "09396baf-23cc-4fe5-bf25-6ec32f74ad2a",
+              "code": "SIW 301",
+              "title": "Industrial Training",
+              "units": 3,
+              "grade": "A"
+            },
+            {
+              "id": "c4a19d5d-6291-4337-8039-46860e94b80d",
+              "code": "CHM 321",
+              "title": "Transition Metal Chemistry",
+              "units": 2,
+              "grade": "C"
+            },
+            {
+              "id": "9dcada35-743c-4c40-ba6f-bba400ff7b8d",
+              "code": "CHM 322",
+              "title": "Organic Reactions",
+              "units": 3,
+              "grade": "A"
+            },
+            {
+              "id": "c2555410-6250-48f8-8c40-c1bdcb47db40",
+              "code": "CHM 323",
+              "title": "Chemical Kinetics",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "f5e003e3-91c1-4f43-a9c5-4bdf62d83c49",
+              "code": "CHM 324",
+              "title": "Electrochemistry",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "94c24919-9fde-4288-93e4-8525a55acb81",
+              "code": "MSB 222",
+              "title": "Swimming and Safety Techniques",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "41dea5b0-ff52-4a9b-9543-6b55dcb7f3ab",
+              "code": "STA 222",
+              "title": "Statistical Method",
+              "units": 3,
+              "grade": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "759a266d-5804-4f8b-a834-42556526990a",
+      "name": "Year 4",
+      "semesters": [
+        {
+          "id": "d0c4b881-4a13-41fc-aa62-443996a30818",
+          "name": "Second Semester",
+          "courses": [
+            {
+              "id": "3c9f8e52-8970-4f88-88d3-70ab3f40f13a",
+              "code": "CHM 431",
+              "title": "Coordination Chemistry",
+              "units": 3,
+              "grade": "C"
+            },
+            {
+              "id": "103b5504-aba7-4394-a8ba-0e6b0b421c6f",
+              "code": "CHM 432",
+              "title": "Organic Synthetic Method",
+              "units": 3,
+              "grade": "A"
+            },
+            {
+              "id": "8dbb0fcd-7360-425c-9177-efa6fc8a41dd",
+              "code": "CHM 433",
+              "title": "Organic reaction Mechanisms",
+              "units": 3,
+              "grade": "A"
+            },
+            {
+              "id": "b73dfd76-dbf3-4bce-b093-20d989fbb9da",
+              "code": "CHM 434",
+              "title": "Molecular Spectroscopy",
+              "units": 3,
+              "grade": "A"
+            },
+            {
+              "id": "4b13de09-fe21-4062-a40b-aaadc4ab0d2e",
+              "code": "CHM 435",
+              "title": "Natural Products Chemistry",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "20ffa4a3-57b5-4028-b437-e8b33047d533",
+              "code": "ICH 413",
+              "title": "Petroleum",
+              "units": 2,
+              "grade": "A"
+            }
+          ]
+        },
+        {
+          "id": "ec90182a-6cd9-4cf4-97b3-d9e518945ee7",
+          "name": "Second Semester",
+          "courses": [
+            {
+              "id": "fb6d0e76-e01c-4f57-9887-497377ec79b5",
+              "code": "CHM 488",
+              "title": "",
+              "units": 5,
+              "grade": "A"
+            },
+            {
+              "id": "a98908cf-df31-4564-9b54-65d351994efd",
+              "code": "",
+              "title": "",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "2d681eee-cc39-40ba-ae01-c26af8ab5113",
+              "code": "",
+              "title": "",
+              "units": 2,
+              "grade": "A"
+            },
+            {
+              "id": "1169548d-39a6-46bb-9b48-1b7f4b62f699",
+              "code": "",
+              "title": "",
+              "units": 2,
+              "grade": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-11-17T16:34:53.283Z"
+}

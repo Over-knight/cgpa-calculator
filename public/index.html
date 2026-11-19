@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CGPA Tracker</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230e1330'/%3E%3Cpath d='M16 7l10 5-10 5-10-5z' fill='%23e3bd63'/%3E%3Cpath d='M10 15v5c0 2 3 4 6 4s6-2 6-4v-5' fill='none' stroke='%23e3bd63' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/js/client/app.js"></script>
+  </head>
+  <body>
+    <!-- Compact banner that pins to the top once the hero scrolls away -->
+    <div class="minibar" id="minibar">
+      <div class="minibar-inner">
+        <div class="mini-cgpa"><span class="mini-label">CGPA</span><strong data-bind="cgpa">—</strong></div>
+        <span class="mini-badge" data-bind="class-short">—</span>
+        <span class="mini-item"><strong data-bind="units">—</strong> units</span>
+        <span class="mini-item mini-outlook" data-bind="outlook-short">—</span>
+        <span class="save save-mini" data-save><span class="dot"></span><span class="save-text">…</span></span>
+      </div>
+    </div>
+
+    <header class="hero" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l10 5-10 5L2 8z" /><path d="M6 10.5V15c0 1.7 2.7 3.5 6 3.5s6-1.8 6-3.5v-4.5" /></svg>
+            </span>
+            <span class="brand-name">Transcript</span>
+            <span class="brand-sub">CGPA tracker · 5.0 scale</span>
+          </div>
+          <span class="save" data-save><span class="dot"></span><span class="save-text">Loading…</span></span>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="cgpa-panel">
+            <p class="eyebrow">Cumulative GPA</p>
+            <div class="cgpa-line">
+              <span class="cgpa-value" data-bind="cgpa">—</span>
+              <span class="cgpa-of">/ 5.00</span>
+            </div>
+            <div class="badge" id="class-badge"><span class="badge-dot"></span><span data-bind="class">—</span></div>
+
+            <div class="meter" aria-hidden="true">
+              <div class="meter-track">
+                <span class="seg seg-low" style="--from: 0; --to: 1.5"></span>
+                <span class="seg seg-third" style="--from: 1.5; --to: 2.4"></span>
+                <span class="seg seg-lower" style="--from: 2.4; --to: 3.5"></span>
+                <span class="seg seg-upper" style="--from: 3.5; --to: 4.5"></span>
+                <span class="seg seg-first" style="--from: 4.5; --to: 5"></span>
+                <span class="meter-pin" id="meter-pin"><span data-bind="cgpa">—</span></span>
+              </div>
+              <div class="meter-labels">
+                <span style="--at: 1.5">1.50</span>
+                <span style="--at: 2.4">2.40</span>
+                <span style="--at: 3.5">3.50</span>
+                <span style="--at: 4.5">4.50</span>
+              </div>
+              <div class="meter-names">
+                <span style="--from: 1.5; --to: 2.4">3rd</span>
+                <span style="--from: 2.4; --to: 3.5">2:2</span>
+                <span style="--from: 3.5; --to: 4.5">2:1</span>
+                <span style="--from: 4.5; --to: 5">1st</span>
+              </div>
+            </div>
+
+            <dl class="hero-stats">
+              <div><dt>Quality points</dt><dd data-bind="points">—</dd></div>
+              <div><dt>Best possible</dt><dd data-bind="best">—</dd></div>
+              <div><dt>Awaiting results</dt><dd><span data-bind="pending">—</span><small> units</small></dd></div>
+            </dl>
+          </section>
+
+          <section class="side">
+            <div class="glass outlook-card">
+              <div class="ring" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <circle class="ring-bg" cx="60" cy="60" r="52" />
+                  <circle class="ring-fg" id="ring-fg" cx="60" cy="60" r="52" />
+                </svg>
+                <div class="ring-center">
+                  <strong data-bind="units-done">—</strong>
+                  <span>of <span data-bind="target">—</span> units</span>
+                </div>
+              </div>
+              <div class="outlook">
+                <p class="eyebrow gold">First class tracker</p>
+                <h2 id="outlook-title">—</h2>
+                <p id="outlook-body" class="outlook-body"></p>
+                <label class="target-field">
+                  <span>Units needed to graduate</span>
+                  <input id="target-units" type="number" min="1" max="1000" step="1" inputmode="numeric" />
+                </label>
+              </div>
+            </div>
+
+            <div class="glass chart-card">
+              <div class="chart-head">
+                <p class="eyebrow">Semester trend</p>
+                <div class="legend">
+                  <span><i class="lg-bar"></i>Semester GPA</span>
+                  <span><i class="lg-line"></i>CGPA</span>
+                  <span><i class="lg-dash"></i>First class</span>
+                </div>
+              </div>
+              <svg id="chart" class="chart" viewBox="0 0 360 160" role="img" aria-label="Semester GPA trend"></svg>
+            </div>
+          </section>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="section-head">
+        <div>
+          <h2>Results</h2>
+          <p>Edits save automatically to <code>data/results.json</code>. Leave a grade as <b>—</b> until the result is out.</p>
+        </div>
+        <button class="btn btn-primary" id="add-year-top" type="button"></button>
+      </div>
+      <div id="years" class="years"></div>
+    </main>
+
+    <footer class="footer">
+      <span>A = 5 · B = 4 · C = 3 · D = 2 · E = 1 · F = 0</span>
+      <span>First Class ≥ 4.50 · 2:1 ≥ 3.50 · 2:2 ≥ 2.40 · Third ≥ 1.50</span>
+      <span><kbd>Ctrl</kbd> + <kbd>S</kbd> saves now · <kbd>Enter</kbd> jumps to next course</span>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

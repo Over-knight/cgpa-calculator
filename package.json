@@ -1,0 +1,16 @@
+{
+  "name": "cgpa-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal CGPA tracker (5.0 scale) with a TypeScript backend that stores results in data/results.json",
+  "scripts": {
+    "build": "tsc -p tsconfig.server.json && tsc -p tsconfig.client.json",
+    "start": "npm run build && node dist/server/server.js",
+    "typecheck": "tsc -p tsconfig.server.json --noEmit && tsc -p tsconfig.client.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "typescript": "^7.0.2"
+  }
+}
